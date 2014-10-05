@@ -1,6 +1,6 @@
 Welcome to the rhizi wiki!
 
-= Force Layout Notes =
+# Force Layout Notes
 Should have two force layouts, to handle editing case
  - edited noted
  - rest of the nodes
