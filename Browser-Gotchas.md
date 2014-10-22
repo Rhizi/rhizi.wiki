@@ -1,0 +1,1 @@
+Drag n drop is broken on firefox nightly with E10S (electrolysis, process per tab).
