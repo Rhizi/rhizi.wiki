@@ -1,3 +1,5 @@
+Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Operational_transformation) Wave, Etherpad based on this.
+
 + [Gobby](http://gobby.0x539.de/trac/wiki)
 + [Firepad](http://www.firepad.io/) [github](https://github.com/firebase/firepad)
 + [Etherpad](http://etherpad.org/)
