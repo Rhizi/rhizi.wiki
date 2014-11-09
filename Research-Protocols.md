@@ -9,4 +9,7 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 [RTCE @wiki](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)
 
 # Operational Transformation
-[review](http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf)
++ [review](http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf)
++ [ot.js](https://operational-transformation.github.io/)
++ [ot.js fitzgen](https://github.com/fitzgen)
++ [coweb](https://github.com/opencoweb/coweb/wiki) this looks more recent. N:N. OT.
