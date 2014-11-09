@@ -7,3 +7,6 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [ACE](https://en.wikipedia.org/wiki/ACE_%28editor%29) uses [BEEP](https://tools.ietf.org/html/rfc3080) (p2p xml based session channel based protocol, nothing specific about diffs or RTCE).
 
 [RTCE @wiki](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)
+
+# Operational Transformation
+[review](http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf)
