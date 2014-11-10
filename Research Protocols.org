@@ -1,7 +1,7 @@
 Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Operational_transformation) Wave, Etherpad based on this.
 
 + [[http://gobby.0x539.de/trac/wiki][gobby]]
-+ [[http://www.firepad.io/][[Firepad]] [[https://github.com/firebase/firepad][github]]
++ [[http://www.firepad.io/][Firepad]] [[https://github.com/firebase/firepad][github]] (closed, akin to derbi/meteor)
 + [[http://etherpad.org/][Etherpad]]
 + [[http://pump.io/][Pump.io]]
 + [[https://en.wikipedia.org/wiki/ACE_%28editor%29][ACE]] uses [[https://tools.ietf.org/html/rfc3080][BEEP]] (p2p xml based session channel based protocol, nothing specific about diffs or RTCE).
