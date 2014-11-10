@@ -22,6 +22,9 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 | infinity | libinfinity ([[https://github.com/jvanveen/py-infinote/blob/master/infinote/protocol.py][python]]) | gobby | + | - | - | ? | + | - |
 | share.js | share.js | derby.js +? | + | + | ? | ? | + | ? |
 | polyphony [[https://github.com/polyphony-ot/libot/blob/master/doc/ot.md][c library]] | [[http://polyphony-ot.com/][text editor]] | + | - | rich text (planned) | ? | + | ? |
+| lib | [[https://github.com/marcelklehr/changesets][changesets]] | ? | + | - | - | ? | + | + |
 | | | easypad | |
 
+| etherpad | todo |
+| lightwave | todo |
 | wave | todo |
