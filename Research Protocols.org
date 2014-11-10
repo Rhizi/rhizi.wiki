@@ -15,7 +15,7 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[https://github.com/fitzgen][ot.js fitzgen]]
 + [[https://github.com/opencoweb/coweb/wiki][coweb]] this looks more recent. N:N. OT.
 + [[http://sharejs.org/][share.js]] (ex wave eng)
- + [[http://derbyjs.com/][derby.js]] (com, but oss?, [lever](https://lever.co/), the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
+ + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
 | protocol | implementation | used by | text support | json | other | how to extend | OT based |
 |----------+----------------+---------+--------------+------+-------+---------------+----------+
