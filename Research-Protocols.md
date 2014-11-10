@@ -15,3 +15,4 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [ot.js fitzgen](https://github.com/fitzgen)
 + [coweb](https://github.com/opencoweb/coweb/wiki) this looks more recent. N:N. OT.
 + [share.js](http://sharejs.org/) (ex wave eng)
+ + [derby.js](http://derbyjs.com/) (com, but oss?, [lever](https://lever.co/), the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
