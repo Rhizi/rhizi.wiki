@@ -17,7 +17,11 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[http://sharejs.org/][share.js]] (ex wave eng)
  + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
-| protocol | implementation | used by | text support | json | other | how to extend | OT based |
-|----------+----------------+---------+--------------+------+-------+---------------+----------+
-| infinity | libinfinity | gobby | + | - | - | ? | ? |
-| share.js | share.js | derby.js +? | + | + | ? | ? | + |
+| protocol | implementation | used by | text support | json | other | how to extend | OT based | distributed |
+|----------+----------------+---------+--------------+------+-------+---------------+----------+----|
+| infinity | libinfinity ([[https://github.com/jvanveen/py-infinote/blob/master/infinote/protocol.py][python]]) | gobby | + | - | - | ? | + | - |
+| share.js | share.js | derby.js +? | + | + | ? | ? | + | ? |
+| polyphony [[https://github.com/polyphony-ot/libot/blob/master/doc/ot.md][c library]] | [[http://polyphony-ot.com/][text editor]] | + | - | rich text (planned) | ? | + | ? |
+| | | easypad | |
+
+| wave | todo |
