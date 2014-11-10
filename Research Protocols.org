@@ -28,3 +28,5 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 | etherpad | todo |
 | [[https://code.google.com/p/lightwave/][lightwave]] | todo |
 | wave | todo |
+
++ ottypes API defined by share.js, used by changesets, others?
