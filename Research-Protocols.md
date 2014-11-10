@@ -14,3 +14,4 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [ot.js](https://operational-transformation.github.io/)
 + [ot.js fitzgen](https://github.com/fitzgen)
 + [coweb](https://github.com/opencoweb/coweb/wiki) this looks more recent. N:N. OT.
++ [share.js](http://sharejs.org/) (ex wave eng)
