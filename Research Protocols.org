@@ -26,5 +26,5 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 | | | easypad | |
 
 | etherpad | todo |
-| lightwave | todo |
+| [[https://code.google.com/p/lightwave/][lightwave]] | todo |
 | wave | todo |
