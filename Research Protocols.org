@@ -1,0 +1,23 @@
+Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Operational_transformation) Wave, Etherpad based on this.
+
++ [[http://gobby.0x539.de/trac/wiki][gobby]]
++ [[http://www.firepad.io/][[Firepad]] [[https://github.com/firebase/firepad][github]]
++ [[http://etherpad.org/][Etherpad]]
++ [[http://pump.io/][Pump.io]]
++ [[https://en.wikipedia.org/wiki/ACE_%28editor%29][ACE]] uses [[https://tools.ietf.org/html/rfc3080][BEEP]] (p2p xml based session channel based protocol, nothing specific about diffs or RTCE).
++ [[https://hal.archives-ouvertes.fr/file/index/docid/86098/filename/cart_document_RR_LIRMM.pdf][Synchronizer]] P2P N copies, lazy, no master copy. 2006.
+
+[[https://en.wikipedia.org/wiki/Collaborative_real-time_editor][RTCE @wiki]]
+
+# Operational Transformation
++ [[http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf][review]]
++ [[https://operational-transformation.github.io/][ot.js]]
++ [[https://github.com/fitzgen][ot.js fitzgen]]
++ [[https://github.com/opencoweb/coweb/wiki][coweb]] this looks more recent. N:N. OT.
++ [share.js](http://sharejs.org/) (ex wave eng)
+ + [derby.js](http://derbyjs.com/) (com, but oss?, [lever](https://lever.co/), the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
+
+| protocol | implementation | used by | text support | json | other | how to extend | OT based |
+|----------+----------------+---------+--------------+------+-------+---------------+----------+
+| infinity | libinfinity | gobby | + | - | - | ? | ? |
+| share.js | share.js | derby.js +? | + | + | ? | ? | + |
