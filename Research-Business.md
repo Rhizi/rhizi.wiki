@@ -1,0 +1,3 @@
++ [opensource.org advocacy](http://opensource.org/advocacy/case_for_business.php) on using open source in general. many reasons to use or write open source are relevant for customers and hence for business. Plus pointers to articles about strategy and business merit (duplicated below)
++ zope went [opensource](http://old.zope.org/Members/paul/BusinessDecision/) (long long time ago)
++ wired article from 1999 table of 22 oss [businesses](http://archive.wired.com/wired/archive/7.05/tour.html)
