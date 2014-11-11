@@ -72,7 +72,7 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 |                     |                            | easypad           |              |                     |               |               |                                                                             |             |
 | [[https://github.com/ether/etherpad-lite/raw/master/doc/easysync/easysync-full-description.pdf][etherpad]]            | [[https://github.com/ether/etherpad-lite/][etherpad-lite]]              | same              | +            | -                   | -             | ?             | no, but similar concept (changesets, history tracking, merging, reordering) | -           |
 | [[https://code.google.com/p/lightwave/][lightwave]]           | todo                       |                   |              |                     |               |               | +                                                                           |             |
-| wave                | todo                       |                   |              |                     |               |               | +                                                                           |             |
+| [[http://www.waveprotocol.org/federation][WFP]] / [[http://www.waveprotocol.org/protocol][wave protocol]] | [[git://git.apache.org/incubator-wave.git][incubator-wave]]             | [[http://incubator.apache.org/wave/demo-servers.html][demo-servers]] [[https://cwiki.apache.org/confluence/display/WAVE/Install+WIAB][WIAB]] | +            | ?                   | rich-text (?) | ?             | +                                                                           | + (XMPP)    |
 
 + ottypes API defined by share.js, used by changesets, others?
 
