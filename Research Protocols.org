@@ -44,7 +44,7 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf][review]] and by [[https://github.com/polyphony-ot/libot/blob/master/doc/ot.md][polyphony-ot]], [[http://www.codecommit.com/blog/java/understanding-and-applying-operational-transformation][understanding]]
 + [[https://operational-transformation.github.io/][ot.js]]
 + [[https://github.com/fitzgen][ot.js fitzgen]]
-+ [[https://github.com/opencoweb/coweb/wiki][coweb]] this looks more recent. N:N. OT.
++ [[https://github.com/opencoweb/coweb/wiki][coweb]] ([[https://groups.google.com/forum/#!forum/opencoweb-dev][ML]]) this looks more recent. N:N. OT.
 + [[http://sharejs.org/][share.js]] (ex wave eng)
  + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
