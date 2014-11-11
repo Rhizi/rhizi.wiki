@@ -74,3 +74,7 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 | wave                | todo                 |             |              |                     |           |               | +                                                                           |             |
 
 + ottypes API defined by share.js, used by changesets, others?
+
+* Dead end / maybe second look
+
++ http://link.springer.com/article/10.1007%2Fs10270-012-0250-3 GReTL graph transformation language. Model based (meta graphs). Got paper from author (can't post online obviously).
