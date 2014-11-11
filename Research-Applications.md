@@ -12,3 +12,6 @@ Collaborative non diagram
 
 Not serious (?)
 + [collabit uses share.js](https://github.com/ehaughee/collabit) collaborative text editor (node, ace, share.js)
+
+# wikipedia
++ [Computer supported collaborative work](https://en.wikipedia.org/wiki/Computer-supported_cooperative_work)
