@@ -48,7 +48,9 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[http://sharejs.org/][share.js]] (ex wave eng)
  + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
-+ RCD - replicated convergent datatypes - ? https://github.com/TobiasHerb/Convergent-Types (seems OT based too looking in the repository).
+RCD / CRDT (replicated convergent data types _or_ convergent / commutative replicated data types)
++ [[http://hal.upmc.fr/file/index/docid/555588/filename/techreport.pdf][tech report 2011]]
++ Tobias Herb's [[https://github.com/TobiasHerb/Convergent-Types][Convergent-Types]] (java). Seems OT based from a cursory look.
 
 * share.js implemented OTTypes
 
