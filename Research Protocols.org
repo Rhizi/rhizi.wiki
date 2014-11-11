@@ -1,3 +1,33 @@
+# Summary
+
+OT based protocol is the way to go, but we can do it in stages:
+1. non ot based protocol (but still changeset concept, we already want this for local undo) + server based
+2. ot based protocol and server based
+3. ot based protocol and peer to peer
+
+Why ot?
++ three properties (causality, intention, convergence) that make sense to us too (to all RTCE, real time collaborative editors)
++ stable, research since 1989
+
+Why not ot?
++ no clear winner of implementation: share.js, libinfinity, more (see table below, needs more work)
+
+Notable useful libraries: peer.js , share.js / ottypes
+
+Etherpad implementation details paper is a must read, they use a different protocol / scheme then ot (operational transformation) but very similar. Still have the idea of merges and rebases. Actually it's probably identical just not using the same terminology. But they are very text based - no sign of trying other docs. And share.js is the opposite - the ottypes interface is abstracted and you need to implement rebasing (i.e. inclusive / exclusive transforms) for your type, and have your own representation.
+
+What needs work is defining the ottype for graphs. It needs to cover:
++ additions
++ deletions
+
+There are cases where no clear solution is evident
++ (deletion, addition)
+ + A does deletion of node x
+ + B does edge from x to y (y is not deleted)
+ + merging options:
+  + drop the edge - B's intention is not honored
+  + leave the edge - A's intention is not honored
+# Details
 Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Operational_transformation) Wave, Etherpad based on this.
 
 + [[http://gobby.0x539.de/trac/wiki][gobby]]
