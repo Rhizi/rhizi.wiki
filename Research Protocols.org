@@ -2,7 +2,7 @@
 
 OT based protocol is the way to go, but we can do it in stages:
 1. non ot based protocol (but still changeset concept, we already want this for local undo) + server based
-2. ot based protocol and server based
+2. ot based protocol and server based (we may want to use [[https://github.com/share/LiveDB][live.db]] abstraction too)
 3. ot based protocol and peer to peer
 
 Why ot?
