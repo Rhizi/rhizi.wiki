@@ -1,6 +1,6 @@
 * Summary
 
-OT based protocol is the way to go, but we can do it in stages:
+OT/CRDT (details later) based protocol is the way to go, but we can do it in stages:
 1. non ot based protocol (but still changeset concept, we already want this for local undo) + server based
 2. ot based protocol and server based (we may want to use [[https://github.com/share/LiveDB][live.db]] abstraction too)
 3. ot based protocol and peer to peer
@@ -48,7 +48,12 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[http://sharejs.org/][share.js]] (ex wave eng)
  + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
-RCD / CRDT (replicated convergent data types _or_ convergent / commutative replicated data types)
+* RCD / CRDT (replicated convergent data types _or_ convergent / commutative replicated data types)
+
+Instead of OT's idea of having general operations and defining special transformations to make them commutative, CRDT uses commutative operations to begin with, resulting in the same state regardless of order of application. Problem is I haven't seen it for anything but text, and haven't found any sources, just published papers.
+
++ [[http://concordant.lip6.fr/][concordant]] from author of TreeTop
++ [[https://hal.inria.fr/file/index/docid/445975/filename/icdcs09-treedoc.pdf][TreeTop]], CRDT based editor (no source found yet)
 + [[http://hal.upmc.fr/file/index/docid/555588/filename/techreport.pdf][tech report 2011]]
 + Tobias Herb's [[https://github.com/TobiasHerb/Convergent-Types][Convergent-Types]] (java). Seems OT based from a cursory look.
 
