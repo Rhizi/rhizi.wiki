@@ -2,6 +2,7 @@ collaborative diagram editors
 + [LucidChart](https://en.wikipedia.org/wiki/LucidChart) (now part of google)
 + [Creately](https://en.wikipedia.org/wiki/Creately) (closed, flash/flex)
 + [code bunk](http://codebunk.com/)
++ [kobra](https://kobra.io/#/) (open / not? has pro version)
 
 Non collaborative diagram editors
 + [XMind](https://en.wikipedia.org/wiki/XMind) open core
