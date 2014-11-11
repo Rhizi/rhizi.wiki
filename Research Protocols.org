@@ -78,6 +78,9 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 * Missing download (paywall)
 
 + [[http://dl.acm.org/citation.cfm?id=587088][Generalizing operational transformation to the standard general markup language]]
++ [[http://dl.acm.org/citation.cfm?doid=289444.289474][Operation transforms for a distributed shared spreadsheet]]
++ [[http://dl.acm.org/citation.cfm?doid=1188816.1188821][Transparent adaptation of single-user applications for multi-user real-time collaboration]]
+
 
 * Dead end / maybe second look
 
