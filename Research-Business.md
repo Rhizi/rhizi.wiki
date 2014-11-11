@@ -3,3 +3,4 @@
 + wired article from 1999 table of 22 oss [businesses](http://archive.wired.com/wired/archive/7.05/tour.html)
 
 + [Matt Assay](http://readwrite.com/2014/10/31/open-source-we-all-use-it-now) thinks (paraphrasing) 'no other pure oss company possible (other then red hat)'
++ [Brian Stevences (CTO@RH, 2006 and still)](http://asay.blogspot.co.il/2006/10/interview-with-red-hat-cto-brian.html) thinks RH business model requires complexity and won't work with apache for instance (almost quoting).
