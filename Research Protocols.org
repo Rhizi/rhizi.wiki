@@ -85,6 +85,7 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 * Blogs / People
 
 + Joseph Gentle's [[http://josephg.com/blog/][blog]]. Ex waver, author of share.js.
++ [[http://hapgood.us/2014/11/06/federated-education-new-directions-in-digital-collaboration/][Federated Education]] blog post.
 
 * Dead end / maybe second look
 
