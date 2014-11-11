@@ -90,6 +90,8 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 * Related, but not quite it
 
 + [[https://en.wikipedia.org/wiki/Text_over_IP][Text over IP]]: [[http://www.rfc-editor.org/rfc/rfc4103.txt][RFC4103]], sip [[http://www.rfc-editor.org/rfc/rfc5194.txt][RFC5194]], [[http://www.itu.int/rec/T-REC-T.140/en][T.140]], [[http://xmpp.org/extensions/xep-0301.html][XEP 0301]], 
+* [[https://en.wikipedia.org/wiki/Ourproject.org][OurProject (wp)]], [[http://kune.cc/][Kune]].
+* pump.io
 
 * Dead end / maybe second look
 
