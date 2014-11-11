@@ -41,7 +41,7 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 [[https://en.wikipedia.org/wiki/Collaborative_real-time_editor][RTCE @wiki]]
 
 * Operational Transformation
-+ [[http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf][review]] and by [[https://github.com/polyphony-ot/libot/blob/master/doc/ot.md][polyphony-ot]], [[http://www.codecommit.com/blog/java/understanding-and-applying-operational-transformation][understanding]]
++ [[http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf][review]], [[http://www3.ntu.edu.sg/home/czsun/projects/otfaq/][FAQ]], [[https://github.com/polyphony-ot/libot/blob/master/doc/ot.md][polyphony-ot]], [[http://www.codecommit.com/blog/java/understanding-and-applying-operational-transformation][understanding]]
 + [[https://operational-transformation.github.io/][ot.js]]
 + [[https://github.com/fitzgen][ot.js fitzgen]]
 + [[https://github.com/opencoweb/coweb/wiki][coweb]] ([[https://groups.google.com/forum/#!forum/opencoweb-dev][ML]]) this looks more recent. N:N. OT.
@@ -86,6 +86,10 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 
 + Joseph Gentle's [[http://josephg.com/blog/][blog]]. Ex waver, author of share.js.
 + [[http://hapgood.us/2014/11/06/federated-education-new-directions-in-digital-collaboration/][Federated Education]] blog post.
+
+* Related, but not quite it
+
++ [[https://en.wikipedia.org/wiki/Text_over_IP][Text over IP]]: [[http://www.rfc-editor.org/rfc/rfc4103.txt][RFC4103]], sip [[http://www.rfc-editor.org/rfc/rfc5194.txt][RFC5194]], [[http://www.itu.int/rec/T-REC-T.140/en][T.140]], [[http://xmpp.org/extensions/xep-0301.html][XEP 0301]], 
 
 * Dead end / maybe second look
 
