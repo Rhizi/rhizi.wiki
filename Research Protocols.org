@@ -1,4 +1,4 @@
-# Summary
+* Summary
 
 OT based protocol is the way to go, but we can do it in stages:
 1. non ot based protocol (but still changeset concept, we already want this for local undo) + server based
@@ -27,7 +27,8 @@ There are cases where no clear solution is evident
  + merging options:
   + drop the edge - B's intention is not honored
   + leave the edge - A's intention is not honored
-# Details
+
+* Details
 Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Operational_transformation) Wave, Etherpad based on this.
 
 + [[http://gobby.0x539.de/trac/wiki][gobby]]
@@ -39,7 +40,7 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 
 [[https://en.wikipedia.org/wiki/Collaborative_real-time_editor][RTCE @wiki]]
 
-# Operational Transformation
+* Operational Transformation
 + [[http://www.collide.info/Lehre/SeminarWS0405/SunEllis98.pdf][review]]
 + [[https://operational-transformation.github.io/][ot.js]]
 + [[https://github.com/fitzgen][ot.js fitzgen]]
