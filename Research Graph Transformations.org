@@ -1,0 +1,5 @@
+This is related to 'Research Protocols' but split for easier editing.
+
++ [[http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=DCD5BE86AF63649F983BDB09BC1F20BC?doi=10.1.1.55.9776&rep=rep1&type=pdf][Defining Operational Behavior of Object Specifications by Attributed Graph Transformation]] overview of partial attributed graph description languages and transformations. High relevancy, did not read.
+
++ [[http://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.170/home/raiser/publications/Raiser2009b.pdf][Formal comparability of GTS]] GTS - graph transformation systems.

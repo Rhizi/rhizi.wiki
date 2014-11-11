@@ -1,3 +1,0 @@
-This is related to 'Research Protocols' but split for easier editing.
-
-+ [[http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=DCD5BE86AF63649F983BDB09BC1F20BC?doi=10.1.1.55.9776&rep=rep1&type=pdf][Defining Operational Behavior of Object Specifications by Attributed Graph Transformation]] overview of partial attributed graph description languages and transformations. High relevancy, did not read.
