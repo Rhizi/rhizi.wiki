@@ -4,4 +4,4 @@
 
 + [Matt Assay](http://readwrite.com/2014/10/31/open-source-we-all-use-it-now) thinks (paraphrasing) 'no other pure oss company possible (other then red hat)'
 + [Brian Stevences (CTO@RH, 2006 and still)](http://asay.blogspot.co.il/2006/10/interview-with-red-hat-cto-brian.html) thinks RH business model requires complexity and won't work with apache for instance (almost quoting).
-+ Joyent's Brian Cantryl open source anti patterns [talk](https://www.youtube.com/watch?v=Pm8P4oCIY3g#t=21m59s) (havn't watched)
++ Joyent's Brian Cantryl open source anti patterns [talk](https://www.youtube.com/watch?v=Pm8P4oCIY3g#t=21m59s) (havn't watched) and recent [post](http://www.joyent.com/blog/sdc-and-manta-are-now-open-source) on open sourcing decision.
