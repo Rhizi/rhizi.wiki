@@ -48,6 +48,15 @@ Major reading: [Operational Transformations](https://en.wikipedia.org/wiki/Opera
 + [[http://sharejs.org/][share.js]] (ex wave eng)
  + [[http://derbyjs.com/][derby.js]] (com, but oss?, [[https://lever.co/][lever]], the hiring culture company, is a major leader? Dana Stadler is in board of lever. 10M$ for derby devel? which includes share.js?)
 
+* share.js implemented OTTypes
+
++ [[https://github.com/ottypes][ottypes]] base, includes c library implementation for text0, and docs
++ [[https://github.com/ottypes/json0][json0]]
++ [[https://github.com/ottypes/rich-text][rich-text]]
++ [[https://github.com/ottypes/text][text]]
++ [[https://github.com/ottypes/text-tp2][text-tp2]] text that supports [[http://en.wikipedia.org/wiki/Operational_transformation#Convergence_properties][transform property 2]]
+
+* Protocol/Library/Application Comparison Table
 | protocol            | implementation       | used by     | text support | json                | other     | how to extend | OT based                                                                    | distributed |
 |---------------------+----------------------+-------------+--------------+---------------------+-----------+---------------+-----------------------------------------------------------------------------+-------------|
 | infinity            | libinfinity ([[https://github.com/jvanveen/py-infinote/blob/master/infinote/protocol.py][python]]) | gobby       | +            | -                   | -         | ?             | +                                                                           | -           |
