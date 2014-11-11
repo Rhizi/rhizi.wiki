@@ -81,6 +81,9 @@ RCD / CRDT (replicated convergent data types _or_ convergent / commutative repli
 + [[http://dl.acm.org/citation.cfm?doid=289444.289474][Operation transforms for a distributed shared spreadsheet]]
 + [[http://dl.acm.org/citation.cfm?doid=1188816.1188821][Transparent adaptation of single-user applications for multi-user real-time collaboration]]
 
+* Blogs / People
+
++ Joseph Gentle's [[http://josephg.com/blog/][blog]]. Ex waver, author of share.js.
 
 * Dead end / maybe second look
 
