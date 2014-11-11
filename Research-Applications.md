@@ -7,5 +7,8 @@ collaborative diagram editors
 Non collaborative diagram editors
 + [XMind](https://en.wikipedia.org/wiki/XMind) open core
 
+Collaborative non diagram
++ [cloud 9 IDE](https://en.wikipedia.org/wiki/Cloud9_IDE) OSS
+
 Not serious (?)
 + [collabit uses share.js](https://github.com/ehaughee/collabit) collaborative text editor (node, ace, share.js)
