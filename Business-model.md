@@ -1,5 +1,8 @@
 Articles of interest:
 
+[Intro to open source licensing and business models]
+(http://www.slideshare.net/GWOcon/04-0214-great-wide-open-andrew-j-hall-an-introduction-to-free-and-open-source-software-licensing-and-business-models)
+
 [Open Source, Dual Licensing and Software Competition by Eric Darmon, Dominique Torre :: SSRN](http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2411501)
 
 
@@ -21,3 +24,4 @@ Articles of interest:
 
 [regarding AGPL licensing]
 (http://www.linux-mag.com/id/3017/)
+
