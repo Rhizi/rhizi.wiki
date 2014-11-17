@@ -1,21 +1,25 @@
 * Rhizi Roadmap
 
+ [fn::document meta TODO: make internal links use properties instead of search, friendlier to html export]
+
 ** Introduction
-This document specifies the highlevel design of the Rhizi software. It is broken into phases corresponding to one or more milestones (i.e. phase 1 will be completed before phase 2 etc.).
+This document is a combination requirements overview and specification overview, tied in with highlevel implementation and technical details, i.e. overall network topology, languages and libraries for the Rhizi software.
 
-It is based on the [[https://docs.google.com/document/d/1x6uNMscJ91rE3D-8GMFjyaIUbJF2LQzrhIqRdt6MTl4/edit][CRI]], Sage requirements (doc To Be Linked To), and Servier requirements, plus some requirements that we are defining, see the [[Requirements]] section.
+It is broken into phases corresponding to one or more milestones (i.e. phase 1 will be completed before phase 2 etc.).
 
-The requirements are short enough to be copied here for reference, but instead I'll reference the document above using R<N> for the requirements N (usually I'll name it as well for clarity). We have 29 requirements at the time of writing this sentence.
+It is based on the [[https://docs.google.com/document/d/1x6uNMscJ91rE3D-8GMFjyaIUbJF2LQzrhIqRdt6MTl4/edit][CRI]], [[https://docs.google.com/document/d/1r_qiZ3mwTBAIQ3DYBJytQr6s9VvZKbdbHKnUFDB8o8M/edit][Sage]] requirements, and TBD Servier requirements, plus some requirements that we are defining, see the [[Requirements]] section.
 
-** Overview
+** Notes
 
 The phases will be cumulative - features described in phase 0 will not be repeated in later phases.
 
 ** Rhizi overview from a technical perspective
 
-Rhizi is a collaborative graph editor. Graph means a computer science meaning, mathematically a pair (V,E) where V is the vertex or nodes group, and E is the edge or link group. I won't complete the definition here to keep it short and avoid errors.
+Rhizi is a multiple user graph editor which aims at real time collaboration down the road.
 
-In Rhizi each node has a special property called it's type. For the sake of implementation this is not different from any other property.
+Graph means a computer science meaning, mathematically a pair (V,E) where V is the vertex or nodes group, and E is the edge or link group. I won't complete the definition here to keep it short and avoid errors.
+
+In Rhizi each node has a special property called it's type.
 
 Representation wise the type should be visualy distinct.
 
@@ -23,6 +27,45 @@ Rhizi is a user centric system. Every operation is done by a user and recorded a
 
 ** Requirements
 
+The requirements are short enough to be copied here for reference, but instead I'll reference the document above using CRI<N>, SAGE<N>, and SERV<N>.
+
+Additional requirements:
++ MAYBE: have a document view. Visible to logged in users only. Will link to individual documents. Not required by any of CRI, SAGE or potential SERV requirements.
+
+*** Definitions
++ Document: A Rhizi document is a single named graph.
++ AIV: The name for the master candidates in CRI.
+
+*** Details
+TODO: every line here should be linked (orgmode style) to the corresponding implementation in one of the phases below.
+
++ CRI1, SAGE1 - ability to create Rhizi graphs
++ CRI2, SAGE2 - visualization of graph, with typed nodes and edges. Types include people, skills and other entities. Translated to our current force like layout using d3's implementation[fn::I expect this to be augmented].
++ CRI3 - nodes are typed (overlap with CRI2)
++ CRI4 - types are associated with a set of typed (in the cs sense, date/email/name/freetext) properties. Given list of supported types/classes:
+  + person: name, email and homepage
+  + Assignments: Title, description, deadline and deliverable format
+  + Deliverables: link URL, File upload/download, title
+  + Skills: Title, description
+  + Projects: Title, description, URL
++ CRI5 - search.
++ CRI6 - twitter like text input. Not defined beyond that[fn:Implemented already, so at this point the document will be the missign documentation].
++ CRI7 - "real time visual feedback of participants input via graph visualization". Does _not_ mean RTCE[fn:Real Time Collaborative Editor]. It just means each participant sees his own edits (exists) and upon document reloading will see everyone elses.
++ CRI8 - hyperlinks
++ CRI9 - we are ignoring this, in the sense that _everyone_ will be able to edit everything, not just admins. There is one feature only admins can do, and it is changing a specific property on specific typed nodes, which then turns that node into non deletable by anyone but administrators.
++ CRI10 - people and skills visualization. TBD how exactly we visualize (well, TBD here).
++ CRI11 - import AVI information into rhizi[fn:we have done cvs importing, can be reused]
++ CRI12 - zoom in & out plus panning
++ CRI13 - account management. Permissions per document - point is not clear, should we implement?
++ CRI14 - there will be a node created for each student, and it will have a contact me button. See [[Adding a student using text input]]
++ CRI15 - login & administration is password protected
++ CRI16 - ability to embed document in standard web pages. <iframe> takes care of this mostly, just need to not introduce any [[https://developer.mozilla.org/en-US/docs/Web/HTTP/X-Frame-Options][X-Frame-Option]] or related problems.
++ CRI17, SAGE1 - unique URL sharable by e-mail. Translated to having a persistent human readable link, and a persistent impossible to guess link (i.e. slug + uuid).
++ CRI18 - Rhizi gantt chart.
+  + Assignment visualization. Assignments have a start and an end time. Assignments contain details and a deliverable format. Nodes can be marked deliverables and only teachers (administrators) have the ability to mark those as 'Approved by teacher'. Deliverables can be marked 'Not done', 'ongoing', 'Done' as well by anyone (or only creator?).
+  + It is possible to see which deliverables each student completed. Non graph view?
+  + It is possible to see the state of all deliverables. Non graph view?
++ CRI19 - Ability to upload files of up to 1MB via the input interface.
 
 ** Architecture overview
 
@@ -77,3 +120,10 @@ This milestone introduces a basic working single user experience:
 ** Phase 1
 '''Centralized multiple user'''
 *** Phase 1 Architecture
+*** User flows
+**** Adding a student using text input
++ User creates new document
++ User logs in (reverse order?)
++ (3) User enters "#Alon is working with #Dor on #Rhizi"
+
+(3) needs to bring in the existing 'Alon' and 'Dor' and possibily 'Rhizi' nodes.
