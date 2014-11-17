@@ -56,7 +56,7 @@ TODO: every line here should be linked (orgmode style) to the corresponding impl
 + CRI10 - people and skills visualization. TBD how exactly we visualize (well, TBD here).
 + CRI11 - import AVI information into rhizi[fn:we have done cvs importing, can be reused]
 + CRI12 - zoom in & out plus panning
-+ CRI13 - account management. Permissions per document - point is not clear, should we implement?
++ CRI13 - Main admin from CRI(super-admin?Sudo-admin?) can create, edit, delete and change admin/non-admin status to all users.
 + CRI14 - there will be a node created for each student, and it will have a contact me button. See [[Adding a student using text input]]
 + CRI15 - login & administration is password protected
 + CRI16 - ability to embed document in standard web pages. <iframe> takes care of this mostly, just need to not introduce any [[https://developer.mozilla.org/en-US/docs/Web/HTTP/X-Frame-Options][X-Frame-Option]] or related problems.
