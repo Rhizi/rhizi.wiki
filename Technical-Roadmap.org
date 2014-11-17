@@ -1,0 +1,79 @@
+* Rhizi Roadmap
+
+** Introduction
+This document specifies the highlevel design of the Rhizi software. It is broken into phases corresponding to one or more milestones (i.e. phase 1 will be completed before phase 2 etc.).
+
+It is based on the [[https://docs.google.com/document/d/1x6uNMscJ91rE3D-8GMFjyaIUbJF2LQzrhIqRdt6MTl4/edit][CRI]], Sage requirements (doc To Be Linked To), and Servier requirements, plus some requirements that we are defining, see the [[Requirements]] section.
+
+The requirements are short enough to be copied here for reference, but instead I'll reference the document above using R<N> for the requirements N (usually I'll name it as well for clarity). We have 29 requirements at the time of writing this sentence.
+
+** Overview
+
+The phases will be cumulative - features described in phase 0 will not be repeated in later phases.
+
+** Rhizi overview from a technical perspective
+
+Rhizi is a collaborative graph editor. Graph means a computer science meaning, mathematically a pair (V,E) where V is the vertex or nodes group, and E is the edge or link group. I won't complete the definition here to keep it short and avoid errors.
+
+In Rhizi each node has a special property called it's type. For the sake of implementation this is not different from any other property.
+
+Representation wise the type should be visualy distinct.
+
+Rhizi is a user centric system. Every operation is done by a user and recorded as such. Every user belongs to a group. There are two groups: Administrators and non-administrators. Some operations are only allowed by administrators.
+
+** Requirements
+
+
+** Architecture overview
+
+Rhizi is aimed to eventually be a P2P system but it will start out as a client/server based system with a single server.
+
+The client will always be a web client. IE8 will be the minimal supported browser, with TBD firefox and TBD chrome minimal requirements (TBD android, TBD iOS).
+
+The server will use python with flask.
+
+Client server communication will be a combination of websockets and XMLHttpRequests (IE8 does not support websockets, but we will look for a library that hides these details or write one or just use XHR for now).
+
+The client will keep a record of it's local history for redo/undo plus logging.
+
+Detailed architecture under each phas:
++ [[Phase 0]]
++ [[Phase 1]]
+
+** Technology overview
+*** Client
++ Langauge: Javascript development (specifically ruled out any translated to javascript language. Perhaps relook for typescript)
++ Framework: none for now
++ Libraries:
+  + jquery
+  + d3
+*** Server
+Single process written in python using flask web framework. Communication using REST to database and with client. Client initiated.
+
+Issues for later:
++ websockets / WebRTC / XHR
++ polling / push
++ framework usage to reduce boilerplate? flask seems pretty good. using a neo4j library.
+
+*** Development
++ Source control: git
++ Issue tracking: github issue tracker
++ Design documents: github wiki (supports markdown, orgmode)
+
+** Phase 0
+'''Single user with persistence'''
+
+This milestone introduces a basic working single user experience:
++ Login - optional at this point
++ Multiple documents supported
+  + Startup loads from document given by initial url, or a default document is loaded if path is empty.
+  + Document access via url: http://rhizi.example.com/document/slug/my-pretty-one or uuid/a-TBD-digit-uuid
+  + 
+
+
+*** Main graph view
+
+*** Phase 0 Architecture
+** Phase 1
+'''Centralized multiple user'''
+*** Phase 1 Architecture
