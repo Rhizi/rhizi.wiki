@@ -62,7 +62,8 @@ TODO: every line here should be linked (orgmode style) to the corresponding impl
 + CRI16 - ability to embed document in standard web pages. <iframe> takes care of this mostly, just need to not introduce any [[https://developer.mozilla.org/en-US/docs/Web/HTTP/X-Frame-Options][X-Frame-Option]] or related problems.
 + CRI17, SAGE1 - unique URL sharable by e-mail. Translated to having a persistent human readable link, and a persistent impossible to guess link (i.e. slug + uuid).
 + CRI18 - Timeline view.
-  + Assignment visualization. Assignments have a start and an end time. Assignments contain details and a deliverable format. Nodes can be marked deliverables and only teachers (administrators) have the ability to mark those as 'Approved by teacher'. Deliverables can be marked 'Not done', 'ongoing', 'Done' as well by anyone (or only creator?).
+  + Assignment type nodes, given by teachers, are the central component on the timeline. - Each assignment must be set with a start and end time and can contain the details of the assignment.
+  + A deliverable type node can contain a file(see 19) that is the students deliverable for the assignment. Student are instructed to connect between their deliverable to the assignment. Nodes can be marked deliverables and only teachers (administrators) have the ability to mark those as 'Approved by teacher'. Deliverables can be marked 'Not done', 'ongoing', 'Done' as well by anyone (or only creator?).
   + It is possible to see which deliverables each student completed. Non graph view?
   + It is possible to see the state of all deliverables. Non graph view?
 + CRI19 - Ability to upload files of up to 1MB via the input interface.
