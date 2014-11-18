@@ -122,6 +122,8 @@ This milestone introduces a basic working single user experience:
 '''Centralized multiple user'''
 *** Phase 1 Architecture
 *** User flows
+Rough idea for landing page:
+[[http://imgur.com/BLx4A2Q]]
 **** Adding a student using text input
 + User creates new document
 + User logs in (reverse order?)
