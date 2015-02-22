@@ -22,10 +22,10 @@ reasons for choosing Hub and Spoke:
 some examples of modern web apps with this pattern:
 
 **Parse**
-![parse dashboard](dl.dropboxusercontent.com/s/ic3p0dpmpmdwahw/Parse-dashboard.jpg)  
+![parse dashboard](http://dl.dropboxusercontent.com/s/ic3p0dpmpmdwahw/Parse-dashboard.jpg)  
 
 **Trello**
-![trello boards](dl.dropboxusercontent.com/s/s2uondj1niekbng/trello-boards.jpg)
+![trello boards](https://dl.dropboxusercontent.com/s/s2uondj1niekbng/trello-boards.jpg)
 
 **Google Drive**
 ![Google Drive](dl.dropboxusercontent.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
