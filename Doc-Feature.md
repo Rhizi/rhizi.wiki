@@ -7,7 +7,7 @@
 * A Doc has collaborators who can edit it
 * a Doc may have permissions for who can view and/or edit it
 
-## Suggested UI Pattern for navigation: Hub and Spoke
+### Suggested UI Pattern for navigation: Hub and Spoke
 Hub and spoke is a pattern when you have a central hub with links to all the destinations (spokes) and on each destination there is usually one link to go back to the hub / complete task.
 
 http://time-tripper.com/uipatterns/Hub_and_Spoke
