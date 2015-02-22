@@ -25,13 +25,13 @@ some examples of modern web apps with this pattern:
 ![parse dashboard](http://dl.dropboxusercontent.com/s/ic3p0dpmpmdwahw/Parse-dashboard.jpg)  
 
 **Trello**
-![trello boards](https://dl.dropboxusercontent.com/s/s2uondj1niekbng/trello-boards.jpg)
+![trello boards](http://dl.dropboxusercontent.com/s/s2uondj1niekbng/trello-boards.jpg)
 
 **Google Drive**
-![Google Drive](dl.dropboxusercontent.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
+![Google Drive](http://dl.dropboxusercontent.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
 
 Here's a quick first draft for the Rhizi Docs dashboard. It is by no means polished:
-![rhizi docs draft](dl.dropboxusercontent.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg)
+![rhizi docs draft](http://dl.dropboxusercontent.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg)
 
 In this sketch we have a dashboard/hub with all documents. every doc is represented by a card with a thumbnail of the graph, the doc name, and for now - the time elapsed since it was modified.
 
