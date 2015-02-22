@@ -30,8 +30,12 @@ some examples of modern web apps with this pattern:
 **Google Drive**
 ![Google Drive](http://dl.dropboxusercontent.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
 
-Here's a quick first draft for the Rhizi Docs dashboard. It is by no means polished:
+
+**Here's a quick first draft for the Rhizi Docs dashboard. It is by no means polished:**
+
 ![rhizi docs draft](http://dl.dropboxusercontent.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg)
+
+[the image on Dropbox](https://www.dropbox.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg?dl=0)
 
 In this sketch we have a dashboard/hub with all documents. every doc is represented by a card with a thumbnail of the graph, the doc name, and for now - the time elapsed since it was modified.
 
