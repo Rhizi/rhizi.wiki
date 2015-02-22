@@ -22,16 +22,16 @@ reasons for choosing Hub and Spoke:
 some examples of modern web apps with this pattern:
 
 **Parse**
-![parse dashboard](https://www.dropbox.com/s/ic3p0dpmpmdwahw/Parse-dashboard.jpg)  
+![parse dashboard](dl.dropboxusercontent.com/s/ic3p0dpmpmdwahw/Parse-dashboard.jpg)  
 
 **Trello**
-![trello boards](https://www.dropbox.com/s/s2uondj1niekbng/trello-boards.jpg)
+![trello boards](dl.dropboxusercontent.com/s/s2uondj1niekbng/trello-boards.jpg)
 
 **Google Drive**
-![Google Drive](https://www.dropbox.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
+![Google Drive](dl.dropboxusercontent.com/s/gi77u83j9g18d5w/Google-drive-docs.jpg)
 
 Here's a quick first draft for the Rhizi Docs dashboard. It is by no means polished:
-![rhizi docs draft](https://www.dropbox.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg)
+![rhizi docs draft](dl.dropboxusercontent.com/s/mcm5fbe4586o04o/Rhizi_Dashboard_001.jpg)
 
 In this sketch we have a dashboard/hub with all documents. every doc is represented by a card with a thumbnail of the graph, the doc name, and for now - the time elapsed since it was modified.
 
