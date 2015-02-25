@@ -43,3 +43,7 @@ more random thoughts:
 * for when there are a lot of docs we could add a dropdown of a list of docs from the top bar, like on Trello and Parse.
 * there could be a search field for finding docs
 
+Ideas from Dor:
+* How about considering organising the files themselves in a Rhizi-doc?
+* I think that you "personal" graph is going to be a key component to the workflow, so might consider that being the central hub for everything else.
+* We should definitely define our product before deciding on this.
