@@ -1,8 +1,8 @@
 # Open Questions
-What do people want to reason about?
-What of it looks good as a graph?
-What of it makes sense as a graph?
-What of it is conducive to reasoning on a graph?
++ What do people want to reason about?
++ What of it looks good as a graph?
++ What of it makes sense as a graph?
++ What of it is conducive to reasoning on a graph?
 
 # What graphs can we import
 + Wiki - structure (all, most edited, most recent)
