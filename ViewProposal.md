@@ -1,8 +1,8 @@
-= Purpose =
+# Purpose
 
 This proposal deals with how to represent the final 2d layout of a given document graph in the database.
 
-= Summary =
+# Summary
 
 For every node in the graph, we store another node of a specific type "View" with an identical id attribute.
 
