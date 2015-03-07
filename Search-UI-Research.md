@@ -1,7 +1,7 @@
-= Purpose =
+# Purpose
 Answer the question: How do other applications provide a search function?
 
-= NCBI =
+# NCBI
 structural constituent of ribosome [PROT] AND arabidopsis thaliana [ORGN]
 
 - square brackets denote type, to reduce the size of the search
