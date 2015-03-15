@@ -1,0 +1,1 @@
+curl -H "Accept: application/json" -X POST -H 'Content-Type: application/json' -d '{"query": "match n return count(n)"}' http://rhizi.local:7474/db/data/cypher
