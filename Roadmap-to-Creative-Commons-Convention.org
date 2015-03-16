@@ -7,5 +7,5 @@
 | metro/grid vis | | |
 | ---- below not sure ---- | | |
 | docker | | |
-| client install | | |
+| client tests | | |
 | standalone install not docker | | |
