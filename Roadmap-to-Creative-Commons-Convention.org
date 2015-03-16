@@ -5,3 +5,7 @@
 | node table vis | | |
 | graph table vis | | |
 | metro/grid vis | | |
+| ---- below not sure ---- | | |
+| docker | | |
+| client install | | |
+| standalone install not docker | | |
