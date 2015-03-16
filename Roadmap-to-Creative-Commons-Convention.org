@@ -1,0 +1,7 @@
+| <b>feature</b> | <b>status (-/+/wip)</b> | bugs (with hashes) |
+|----------------+-------------------------+--------------------+
+| documents | wip | |
+| types | | |
+| node table vis | | |
+| graph table vis | | |
+| metro/grid vis | | |
